@@ -1,0 +1,1287 @@
+[
+  {
+    "id": 1,
+    "input": "https://t.me/tvoe_vremya_krsk/3194",
+    "output": [
+      "https://t.me/tvoe_vremya_krsk/3194"
+    ]
+  },
+  {
+    "id": 2,
+    "input": "https://vk.com/feed?section=search&q=%23%D0%B2%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D0%B5%D0%BC",
+    "output": [
+      "https://vk.ru/feed"
+    ]
+  },
+  {
+    "id": 3,
+    "input": "https://vk.com/wall-15812938?w=wall-15812938_7378%2Fall",
+    "output": [
+      "https://vk.ru/wall-15812938"
+    ]
+  },
+  {
+    "id": 4,
+    "input": "Заведующий",
+    "output": []
+  },
+  {
+    "id": 5,
+    "input": "https://sun9-40.userapi.com/impg/TyZ_F7qWsS9NEQ-dkPOK_AbJvWVC9CCGNOr2xQ/m3KyIU5kpVg.jpg?size=605x807&quality=95&sign=2365625c827eae5ffdb8863686612c10&c_uniq_tag=LXhG0WRGo6SrokqGVarWb4r1vrIkg6wqDYi_GfqZwes&type=album",
+    "output": [
+      "https://sun9-40.userapi.com/impg/TyZ_F7qWsS9NEQ-dkPOK_AbJvWVC9CCGNOr2xQ/m3KyIU5kpVg.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "input": "https://vk.com/wall-217205976_454    https://vk.com/wall-217205976_455",
+    "output": [
+      "https://vk.ru/wall-217205976_454",
+      "https://vk.ru/wall-217205976_455"
+    ]
+  },
+  {
+    "id": 7,
+    "input": "https://vk.com/wall-207862709_690  https://vk.com/wall-207862709_691  https://vk.com/wall-207862709_692  https://vk.com/wall-207862709_693  https://vk.com/wall-207862709_694",
+    "output": [
+      "https://vk.ru/wall-207862709_690",
+      "https://vk.ru/wall-207862709_691",
+      "https://vk.ru/wall-207862709_692",
+      "https://vk.ru/wall-207862709_693",
+      "https://vk.ru/wall-207862709_694"
+    ]
+  },
+  {
+    "id": 8,
+    "input": "https://vk.com/public203552167?z=photo-203552167_457239773%2Falbum-203552167_00%2Frev",
+    "output": [
+      "https://vk.ru/public203552167"
+    ]
+  },
+  {
+    "id": 9,
+    "input": "https://vk.com/club145371898?w=wall-145371https://vk.com/club145371898?w=wall-145371898_4153 898_4154",
+    "output": [
+      "https://vk.ru/club145371898",
+      "https://vk.ru/club145371898"
+    ]
+  },
+  {
+    "id": 10,
+    "input": "https://vk. com/zgrcekit",
+    "output": [
+      "https://vk.ru/zgrcekit"
+    ]
+  },
+  {
+    "id": 11,
+    "input": "https://telesco.pe/rusmikola/807, https://t.me/, https://vk.com/raspopin_n?w=wall2713687_1282rusmikola/808,",
+    "output": [
+      "https://telesco.pe/rusmikola/807",
+      "https://t.me/",
+      "https://vk.ru/raspopin_n"
+    ]
+  },
+  {
+    "id": 12,
+    "input": "https://vk.com/public211959405?w=wall-211959405_870",
+    "output": [
+      "https://vk.ru/public211959405"
+    ]
+  },
+  {
+    "id": 13,
+    "input": "https://vk.com/digitalkrsk24?w=wall-19280849, https://t.me/kras_digital/2583, 4_3929 , https://ok.ru/digitalkrsk24/topic/156430883080384",
+    "output": [
+      "https://vk.ru/digitalkrsk24",
+      "https://t.me/kras_digital/2583",
+      "https://ok.ru/digitalkrsk24/topic/156430883080384"
+    ]
+  },
+  {
+    "id": 14,
+    "input": "httpsvk.comclub192877911#:~:text=%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5%202024,%D0%9F%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%BF%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D0%B2%D1%88%D0%B8%D1%85%D1%81%D1%8F",
+    "output": []
+  },
+  {
+    "id": 15,
+    "input": "https://vk.com/httpsvk.comclub211825265?w=wall-211825265_781",
+    "output": [
+      "https://vk.ru/"
+    ]
+  },
+  {
+    "id": 16,
+    "input": "http://vk.com/public217731299",
+    "output": [
+      "https://vk.ru/public217731299"
+    ]
+  },
+  {
+    "id": 17,
+    "input": "httpc://vk.com/public217383223",
+    "output": [
+      "https://vk.ru/public217383223"
+    ]
+  },
+  {
+    "id": 18,
+    "input": "Https://vk.com/club217442327",
+    "output": [
+      "https://vk.ru/club217442327"
+    ]
+  },
+  {
+    "id": 19,
+    "input": "https//vk.com/public217115339",
+    "output": [
+      "https://vk.ru/public217115339"
+    ]
+  },
+  {
+    "id": 20,
+    "input": "https//vk.com/public217115339",
+    "output": [
+      "https://vk.ru/public217115339"
+    ]
+  },
+  {
+    "id": 21,
+    "input": "Ссылка на официальную страницу",
+    "output": []
+  },
+  {
+    "id": 22,
+    "input": "https://vk.com/aod ms24",
+    "output": [
+      "https://vk.ru/aod"
+    ]
+  },
+  {
+    "id": 23,
+    "input": "17 марта - последний день для голосования. Избирательные участки работают с 8.00 - 20.00  Каждый проголосовавший может принять участие в Викторине. Викторина посвящена 90-летию образования Красноярского края и направлена на вовлечение жителей в изучение природы, истории и культуры родного региона. Ознакомиться с условиями участия и полным списком победителей в викторине можно на сайте викторина2024.рф. На все интересующие вопросы ответят по телефону единой горячей линии: 8-800-100-14-24  #выбираемПрезидента #Красноярскийкрай",
+    "output": []
+  },
+  {
+    "id": 24,
+    "input": "после опубликования поста активную ссылку на него нужно разместитьь в гугл форме здесь https://docs.google.com/spreadsheets/d/1uQ2VkJ-Rp-zCh6x6trafNRF1hD3Tnn-Nqd45m_Y11Jg/edit?usp=sharing",
+    "output": [
+      "https://docs.google.com/spreadsheets/d/1uQ2VkJ-Rp-zCh6x6trafNRF1hD3Tnn-Nqd45m_Y11Jg/edit"
+    ]
+  },
+  {
+    "id": 25,
+    "input": "1.  https://vk.com/public212981532?w=wall-212981532_557",
+    "output": [
+      "https://vk.ru/public212981532"
+    ]
+  },
+  {
+    "id": 26,
+    "input": "https://vk.com/public217385721?w=wall-217385721_469,https://vk.com/public217385721?w=wall-217385721_470, https://vk.com/public217385721?w=wall-217385721_473 , https://vk.com/public217385721?w=wall-217385721_467",
+    "output": [
+      "https://vk.ru/public217385721",
+      "https://vk.ru/public217385721",
+      "https://vk.ru/public217385721",
+      "https://vk.ru/public217385721"
+    ]
+  },
+  {
+    "id": 27,
+    "input": "https://vk.com/httpsvk.comclub211825265?w=wall-211825265_781",
+    "output": [
+      "https://vk.ru/"
+    ]
+  },
+  {
+    "id": 28,
+    "input": "https://vk.com/wall-207148281_1145 ;  https://vk.com/wall-207148281_1147 ;   https://vk.com/wall-207148281_1151 ; https://vk.com/wall-207148281_1168 ; https://vk.com/wall-207148281_1169",
+    "output": [
+      "https://vk.ru/wall-207148281_1145",
+      "https://vk.ru/wall-207148281_1147",
+      "https://vk.ru/wall-207148281_1151",
+      "https://vk.ru/wall-207148281_1168",
+      "https://vk.ru/wall-207148281_1169"
+    ]
+  },
+  {
+    "id": 29,
+    "input": "• https://vk.com/wall-217094378_304",
+    "output": [
+      "https://vk.ru/wall-217094378_304"
+    ]
+  },
+  {
+    "id": 30,
+    "input": "t.me/nazarovoofficially /8259",
+    "output": [
+      "https://t.me/nazarovoofficially"
+    ]
+  },
+  {
+    "id": 31,
+    "input": "https://vk/com/wall-67295671_1462",
+    "output": [
+      "https://vk.ru/wall-67295671_1462"
+    ]
+  },
+  {
+    "id": 32,
+    "input": "https://m.vk.ru/wall-213816528_739",
+    "output": [
+      "https://vk.ru/wall-213816528_739"
+    ]
+  },
+  {
+    "id": 33,
+    "input": "https://m.ok.ru/profile/587443413302/statuses/156830459574326",
+    "output": [
+      "https://ok.ru/profile/587443413302/statuses/156830459574326"
+    ]
+  },
+  {
+    "id": 34,
+    "input": "https://m.ok.ru/dk?st.cmd=altGroupMediaThemeComments&st.groupId=61519743942742&st.themeId=157164019817814&st.rf=off&_prevCmd=altGroupMain&tkn=4751&_cl.id=1710567085802&_clickLog=%5B%7B%22target%22%3A%22text%22%7D%2C%7B%22target%22%3A%22content%22%7D%2C%7B%22topicId%22%3A%22157164019817814%22%2C%22groupId%22%3A%2261519743942742%22%2C%22target%22%3A%22topicCard%22%7D%2C%7B%22feedPage%22%3A%221%22%2C%22topicId%22%3A%22157164019817814%22%2C%22feedPosition%22%3A%222%22%2C%22feedFeatures%22%3A%220c01b400020202ffffff0000ffff00000000000000010100800000ffff07000201b401d0f7a4%22%2C%22feedId%22%3A%22feedId_0302000037f3ae7c00560000ad5a8a689756%22%2C%22groupId%22%3A%2261519743942742%22%7D%2C%7B%22feedLocation%22%3A%22group%22%2C%22feedFilterId%22%3A%22101%22%2C%22offerLocation%22%3A%22FEED%22%7D%5D&_cl.sID=altGroupMain",
+    "output": [
+      "https://ok.ru/dk"
+    ]
+  },
+  {
+    "id": 35,
+    "input": "https:vk.com/wail-212962227_377",
+    "output": [
+      "https://vk.ru/wail-212962227_377"
+    ]
+  },
+  {
+    "id": 36,
+    "input": "https://sh4-achinsk-r04.gosweb.gosuslugi.ru/roditelyam-i-uchenikam/novosti/novosti_1289.html",
+    "output": [
+      "https://sh4-achinsk-r04.gosweb.gosuslugi.ru/roditelyam-i-uchenikam/novosti/novosti_1289.html"
+    ]
+  },
+  {
+    "id": 37,
+    "input": "https://fast.vk.com/public213485744",
+    "output": [
+      "https://vk.ru/public213485744"
+    ]
+  },
+  {
+    "id": 38,
+    "input": "https://ds-olenenok-norilsk-r04.gosweb.gosuslugi.ru/nash-detskiy-sad/novosti-i-sobytiya/golosuem-vsey-semey.html",
+    "output": [
+      "https://ds-olenenok-norilsk-r04.gosweb.gosuslugi.ru/nash-detskiy-sad/novosti-i-sobytiya/golosuem-vsey-semey.html"
+    ]
+  },
+  {
+    "id": 39,
+    "input": "https://vk.com/wall-212762540_1155",
+    "output": [
+      "https://vk.ru/wall-212762540_1155"
+    ]
+  },
+  {
+    "id": 40,
+    "input": "https://vk.com/public217438341?w=wall-217438341_203",
+    "output": [
+      "https://vk.ru/public217438341"
+    ]
+  },
+  {
+    "id": 41,
+    "input": "https://vk.com/wall-217644230_33",
+    "output": [
+      "https://vk.ru/wall-217644230_33"
+    ]
+  },
+  {
+    "id": 42,
+    "input": "https://vk.com/public172596821?w=wall-172596821_5701",
+    "output": [
+      "https://vk.ru/public172596821"
+    ]
+  },
+  {
+    "id": 43,
+    "input": "Ссылка на официальную страницу",
+    "output": []
+  },
+  {
+    "id": 44,
+    "input": "Ссылка на пост с этим ЛОМ",
+    "output": []
+  },
+  {
+    "id": 45,
+    "input": "Заведующий",
+    "output": []
+  },
+  {
+    "id": 46,
+    "input": "https://vk.com/club131584631",
+    "output": [
+      "https://vk.ru/club131584631"
+    ]
+  },
+  {
+    "id": 47,
+    "input": "http://vk.com/club62778092",
+    "output": [
+      "https://vk.ru/club62778092"
+    ]
+  },
+  {
+    "id": 48,
+    "input": "https://vk.com/agochs_krsk ",
+    "output": [
+      "https://vk.ru/agochs_krsk"
+    ]
+  },
+  {
+    "id": 49,
+    "input": "https://vk.com/aod ms24",
+    "output": [
+      "https://vk.ru/aod"
+    ]
+  },
+  {
+    "id": 50,
+    "input": "https://ok.ru/group/70000001022909",
+    "output": [
+      "https://ok.ru/group/70000001022909"
+    ]
+  },
+  {
+    "id": 51,
+    "input": "https://ok.ru/group/70000002039874 ",
+    "output": [
+      "https://ok.ru/group/70000002039874"
+    ]
+  },
+  {
+    "id": 52,
+    "input": "https://m.vk.com/sch_4kras",
+    "output": [
+      "https://vk.ru/sch_4kras"
+    ]
+  },
+  {
+    "id": 53,
+    "input": "https://vk.com/vk.comschool_norilsk3",
+    "output": [
+      "https://vk.ru/vk.ruschool_norilsk3"
+    ]
+  },
+  {
+    "id": 54,
+    "input": "httpc://vk.com/public217383223",
+    "output": [
+      "https://vk.ru/public217383223"
+    ]
+  },
+  {
+    "id": 55,
+    "input": "hhtps://vk.com/pervomaysk124",
+    "output": [
+      "https://vk.ru/pervomaysk124"
+    ]
+  },
+  {
+    "id": 56,
+    "input": "Https://vk.com/club217442327",
+    "output": [
+      "https://vk.ru/club217442327"
+    ]
+  },
+  {
+    "id": 57,
+    "input": "http://vk/com/club215237539",
+    "output": [
+      "https://vk.ru/club215237539"
+    ]
+  },
+  {
+    "id": 58,
+    "input": " https://vk.com/club171624717",
+    "output": [
+      "https://vk.ru/club171624717"
+    ]
+  },
+  {
+    "id": 59,
+    "input": "https://vk.com/public217460076?w=wall-217460076_54",
+    "output": [
+      "https://vk.ru/public217460076"
+    ]
+  },
+  {
+    "id": 60,
+    "input": "https://vk.com/public212445614?w=wall-212445614_3075",
+    "output": [
+      "https://vk.ru/public212445614"
+    ]
+  },
+  {
+    "id": 61,
+    "input": "https://vk.com/lesohr10?w=wall-217205934_541",
+    "output": [
+      "https://vk.ru/lesohr10"
+    ]
+  },
+  {
+    "id": 62,
+    "input": "https://vk.com/divlt?w=wall-5348613_5980%2Fall",
+    "output": [
+      "https://vk.ru/divlt"
+    ]
+  },
+  {
+    "id": 63,
+    "input": "https://vk.com/shalinskaya.shcola1?w=wall-161904261_1442%2Fall",
+    "output": [
+      "https://vk.ru/shalinskaya.shcola1"
+    ]
+  },
+  {
+    "id": 64,
+    "input": "https://vk.com/zatodelfin?z=photo-133257622_457253108%2Falbum-133257622_00%2Frev",
+    "output": [
+      "https://vk.ru/zatodelfin"
+    ]
+  },
+  {
+    "id": 65,
+    "input": "https://vk.com/video-210789453_456239019?list=3088c56d88057fece7",
+    "output": [
+      "https://vk.ru/video-210789453_456239019"
+    ]
+  },
+  {
+    "id": 66,
+    "input": "https://vk.com/schoool144krsk?w=wall-156475685_10052",
+    "output": [
+      "https://vk.ru/schoool144krsk"
+    ]
+  },
+  {
+    "id": 67,
+    "input": "после опубликования поста активную ссылку на него нужно разместитьь в гугл форме здесь https://docs.google.com/spreadsheets/d/1uQ2VkJ-Rp-zCh6x6trafNRF1hD3Tnn-Nqd45m_Y11Jg/edit?usp=sharing",
+    "output": [
+      "https://docs.google.com/spreadsheets/d/1uQ2VkJ-Rp-zCh6x6trafNRF1hD3Tnn-Nqd45m_Y11Jg/edit"
+    ]
+  },
+  {
+    "id": 68,
+    "input": "https://vk.com/photo-211526560_457239382?access_key=820729a0c6bf4e1f6f ",
+    "output": [
+      "https://vk.ru/photo-211526560_457239382"
+    ]
+  },
+  {
+    "id": 69,
+    "input": "https://vk.com/wall-212671507_431        ",
+    "output": [
+      "https://vk.ru/wall-212671507_431"
+    ]
+  },
+  {
+    "id": 70,
+    "input": "https://t.me/lesosibirsk_adm/6633?single",
+    "output": [
+      "https://t.me/lesosibirsk_adm/6633"
+    ]
+  },
+  {
+    "id": 71,
+    "input": "https://vk.com/club212119405?w=wall-212119405_351%2Fall",
+    "output": [
+      "https://vk.ru/club212119405"
+    ]
+  },
+  {
+    "id": 72,
+    "input": "https://m.vk.com/wall-217318532_59?act=edit&wide=1",
+    "output": [
+      "https://vk.ru/wall-217318532_59"
+    ]
+  },
+  {
+    "id": 73,
+    "input": "https://m.vk.com/wall-217442843_149#pop_share",
+    "output": [
+      "https://vk.ru/wall-217442843_149"
+    ]
+  },
+  {
+    "id": 74,
+    "input": "https://vk.com/pobeda24fok?w=wall-224991774_8%2Fall",
+    "output": [
+      "https://vk.ru/pobeda24fok"
+    ]
+  },
+  {
+    "id": 75,
+    "input": "https://vk.com/ach_dk?z=video-217643026_456239043%2F04e95cd6c6931c5f67%2Fpl_wall_-217643026",
+    "output": [
+      "https://vk.ru/ach_dk"
+    ]
+  },
+  {
+    "id": 76,
+    "input": " https://forms.yandex.ru/u/65e97a4184227c3b35e23b1d/",
+    "output": [
+      "https://forms.yandex.ru/u/65e97a4184227c3b35e23b1d/"
+    ]
+  },
+  {
+    "id": 77,
+    "input": "https://vk.com/id401647381?from=search&w=wall401647381_2190%2Fall",
+    "output": [
+      "https://vk.ru/id401647381"
+    ]
+  },
+  {
+    "id": 78,
+    "input": "https://vk.com/ach_dk?z=video-217643026_456239044%2Fcbc265012bfffc9cbf%2Fpl_post_-217643026_581",
+    "output": [
+      "https://vk.ru/ach_dk"
+    ]
+  },
+  {
+    "id": 79,
+    "input": "https://sun78-2.userapi.com/impg/EJgw3yAR8rTJnhvy6q83uG77CeIvfa2xYoX3yA/lOrTyhc9O8o.jpg?size=807x605&quality=96&sign=9237ba9b2438b75810c91fefb45c4023&c_uniq_tag=oN5Qg8O5govdcQFIUPi9XWN6Nr411GBPwBIleBxBDDc&type=album",
+    "output": [
+      "https://sun78-2.userapi.com/impg/EJgw3yAR8rTJnhvy6q83uG77CeIvfa2xYoX3yA/lOrTyhc9O8o.jpg"
+    ]
+  },
+  {
+    "id": 80,
+    "input": "https://m.vk.ru/wall-213816528_736",
+    "output": [
+      "https://vk.ru/wall-213816528_736"
+    ]
+  },
+  {
+    "id": 81,
+    "input": "https://vk.com/public212918577?z=photo-212918577_457239194%2Falbum-212918577_00%2Frev  ",
+    "output": [
+      "https://vk.ru/public212918577"
+    ]
+  },
+  {
+    "id": 82,
+    "input": "ttps://vk.com/public217148095?w=wall-217148095_237",
+    "output": [
+      "https://vk.ru/public217148095"
+    ]
+  },
+  {
+    "id": 83,
+    "input": "https://vk.com/video-141346688_456239197?access_key=55f34bb327573990df",
+    "output": [
+      "https://vk.ru/video-141346688_456239197"
+    ]
+  },
+  {
+    "id": 84,
+    "input": "https://vk.com/les_lib?z=photo-79390575_457267170%2Falbum-79390575_00%2Frev",
+    "output": [
+      "https://vk.ru/les_lib"
+    ]
+  },
+  {
+    "id": 85,
+    "input": "https://vk.com/borvestnik?w=wall-188917111_11731%2Fall",
+    "output": [
+      "https://vk.ru/borvestnik"
+    ]
+  },
+  {
+    "id": 86,
+    "input": "https://vk.com/club211136518?z=photo-211136518_457240816%2Fwall-211136518_642 ",
+    "output": [
+      "https://vk.ru/club211136518"
+    ]
+  },
+  {
+    "id": 87,
+    "input": "https://vk.com/wall-218744587_2178    https://vk.com/wall-218744587_2180    ",
+    "output": [
+      "https://vk.ru/wall-218744587_2178",
+      "https://vk.ru/wall-218744587_2180"
+    ]
+  },
+  {
+    "id": 88,
+    "input": "https://vk.com/club211136518?z=photo-211136518_457240818%2Fwall-211136518_644",
+    "output": [
+      "https://vk.ru/club211136518"
+    ]
+  },
+  {
+    "id": 89,
+    "input": " 1.  https://vk.com/public212981532?w=wall-212981532_557",
+    "output": [
+      "https://vk.ru/public212981532"
+    ]
+  },
+  {
+    "id": 90,
+    "input": "https://vk.com/wall-212673768?own=1",
+    "output": [
+      "https://vk.ru/wall-212673768"
+    ]
+  },
+  {
+    "id": 91,
+    "input": "2. https://vk.com/public212981532?w=wall-212981532_558",
+    "output": [
+      "https://vk.ru/public212981532"
+    ]
+  },
+  {
+    "id": 92,
+    "input": "3. https://vk.com/public212981532?w=wall-212981532_559",
+    "output": [
+      "https://vk.ru/public212981532"
+    ]
+  },
+  {
+    "id": 93,
+    "input": "https://vk.com/feed?section=search&q=%23%D0%B2%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D0%B5%D0%BC",
+    "output": [
+      "https://vk.ru/feed"
+    ]
+  },
+  {
+    "id": 94,
+    "input": "https://vk.com/public200863006?_smt=groups_list%3A1&w=wall-200863006_940",
+    "output": [
+      "https://vk.ru/public200863006"
+    ]
+  },
+  {
+    "id": 95,
+    "input": " https://vk.com/video-217042112_456239023?list=e17d97e5b7e03dda06",
+    "output": [
+      "https://vk.ru/video-217042112_456239023"
+    ]
+  },
+  {
+    "id": 96,
+    "input": "https://vk.com/wall-217205976_454    https://vk.com/wall-217205976_455 ",
+    "output": [
+      "https://vk.ru/wall-217205976_454",
+      "https://vk.ru/wall-217205976_455"
+    ]
+  },
+  {
+    "id": 97,
+    "input": "https://vk.com/wall-207862709_690  https://vk.com/wall-207862709_691  https://vk.com/wall-207862709_692  https://vk.com/wall-207862709_693  https://vk.com/wall-207862709_694",
+    "output": [
+      "https://vk.ru/wall-207862709_690",
+      "https://vk.ru/wall-207862709_691",
+      "https://vk.ru/wall-207862709_692",
+      "https://vk.ru/wall-207862709_693",
+      "https://vk.ru/wall-207862709_694"
+    ]
+  },
+  {
+    "id": 98,
+    "input": "https://vk.com/im?sel=24665147&w=wall-43099753_21266%2F024327eea0560b2605",
+    "output": [
+      "https://vk.ru/im"
+    ]
+  },
+  {
+    "id": 99,
+    "input": "https://vk.com/raspopin_n?w=wall2713687_1281",
+    "output": [
+      "https://vk.ru/raspopin_n"
+    ]
+  },
+  {
+    "id": 100,
+    "input": "https://vk.com/club200183278?w=wall-200183 https://vk.com/club200183278?w=wall-200183278_2456%2Fall278_2455%2Fall",
+    "output": [
+      "https://vk.ru/club200183278",
+      "https://vk.ru/club200183278"
+    ]
+  },
+  {
+    "id": 101,
+    "input": "https://telesco.pe/rusmikola/807, https://t.me/, https://vk.com/raspopin_n?w=wall2713687_1282rusmikola/808, ",
+    "output": [
+      "https://telesco.pe/rusmikola/807",
+      "https://t.me/",
+      "https://vk.ru/raspopin_n"
+    ]
+  },
+  {
+    "id": 102,
+    "input": " https://vk.com/public211959405?w=wall-211959405_870",
+    "output": [
+      "https://vk.ru/public211959405"
+    ]
+  },
+  {
+    "id": 103,
+    "input": "vk.com/verhnepashinoadm?w=wall-217364944_747",
+    "output": [
+      "https://vk.ru/verhnepashinoadm"
+    ]
+  },
+  {
+    "id": 104,
+    "input": "http://sport.yar-rugby.ru/news/regbisty-krasnogo-yara-progolosovali-na-vyborakh-prezidenta-rf.htm ",
+    "output": [
+      "https://sport.yar-rugby.ru/news/regbisty-krasnogo-yara-progolosovali-na-vyborakh-prezidenta-rf.htm"
+    ]
+  },
+  {
+    "id": 105,
+    "input": "http://ds-alenushka.gbu.su/category/новости/",
+    "output": [
+      "https://ds-alenushka.gbu.su/category/новости/"
+    ]
+  },
+  {
+    "id": 106,
+    "input": "https://vk.com/video-217047598_456239118?access_key=a980f76284fcdfef49  https://vk.com/video-217047598_456239121?access_key=8f55cb582018351a71  https://vk.com/video-217047598_456239122?access_key=8aa515d3187ee7787c ",
+    "output": [
+      "https://vk.ru/video-217047598_456239118",
+      "https://vk.ru/video-217047598_456239121",
+      "https://vk.ru/video-217047598_456239122"
+    ]
+  },
+  {
+    "id": 107,
+    "input": "https://vk.com/dyuc2001?from=search&w=wall-160482316_1919",
+    "output": [
+      "https://vk.ru/dyuc2001"
+    ]
+  },
+  {
+    "id": 108,
+    "input": "https://vk.com/httpsvk.comclub192877911#:~:text=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%202024,%D0%9F%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B5%D1%89%D1%91 ",
+    "output": [
+      "https://vk.ru/"
+    ]
+  },
+  {
+    "id": 109,
+    "input": "https://vk.com/minfin24?from=search&w=wall-203459915_418",
+    "output": [
+      "https://vk.ru/minfin24"
+    ]
+  },
+  {
+    "id": 110,
+    "input": "https://vk.com/httpsvk.comclub192877911#:~:text=%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5%202024,%D0%9F%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%BF%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D0%B2%D1%88%D0%B8%D1%85%D1%81%D1%8F ",
+    "output": [
+      "https://vk.ru/"
+    ]
+  },
+  {
+    "id": 111,
+    "input": "ttps://t.me/c/1274082846/1136",
+    "output": [
+      "https://t.me/c/1274082846/1136"
+    ]
+  },
+  {
+    "id": 112,
+    "input": "https://ok.ru/profile/597508972312/statuses/157326738333720     https://ok.ru/profile/597508972312/statuses/157327410143256      https://vk.com/club216937690?z=photo-216937690_457239165%2Falbum-216937690_00%2Frev  ",
+    "output": [
+      "https://ok.ru/profile/597508972312/statuses/157326738333720",
+      "https://ok.ru/profile/597508972312/statuses/157327410143256",
+      "https://vk.ru/club216937690"
+    ]
+  },
+  {
+    "id": 113,
+    "input": "vk.com/public217530085",
+    "output": [
+      "https://vk.ru/public217530085"
+    ]
+  },
+  {
+    "id": 114,
+    "input": "https://vk.com/s.selyunin?from=search&w=wall215856015_865%2Fall",
+    "output": [
+      "https://vk.ru/s.selyunin"
+    ]
+  },
+  {
+    "id": 115,
+    "input": "https://vk.com/public217227840?z=photo762588491_457239532%2Fwall-217227840_65",
+    "output": [
+      "https://vk.ru/public217227840"
+    ]
+  },
+  {
+    "id": 116,
+    "input": "https://vk.com/club138173498?w=wall-138173498_535%2Fall     https://vk.com/club138173498?w=wall-138173498_537%2Fall",
+    "output": [
+      "https://vk.ru/club138173498",
+      "https://vk.ru/club138173498"
+    ]
+  },
+  {
+    "id": 117,
+    "input": "https://vk.com/union_sharypovo?w=wall-103443286_1556%2Fall   https://vk.com/union_sharypovo?w=wall-103443286_1558%2Fall ",
+    "output": [
+      "https://vk.ru/union_sharypovo",
+      "https://vk.ru/union_sharypovo"
+    ]
+  },
+  {
+    "id": 118,
+    "input": "https://vk.com/public217604714?w=wall-217604714_226  https://vk.com/public217604714?w=wall-217604714_223  ",
+    "output": [
+      "https://vk.ru/public217604714",
+      "https://vk.ru/public217604714"
+    ]
+  },
+  {
+    "id": 119,
+    "input": "https://vk.com/ktr24culture?w=wall-9458394_983  https://vk.com/ktr24culture?w=wall-9458394_981 ",
+    "output": [
+      "https://vk.ru/ktr24culture",
+      "https://vk.ru/ktr24culture"
+    ]
+  },
+  {
+    "id": 120,
+    "input": "https://vk.com/public217608385?w=wall-217608385_259  https://vk.com/public217608385?w=wall-217608385_255 https://vk.com/public217608385?w=wall-217608385_257   ",
+    "output": [
+      "https://vk.ru/public217608385",
+      "https://vk.ru/public217608385",
+      "https://vk.ru/public217608385"
+    ]
+  },
+  {
+    "id": 121,
+    "input": "https://vk.com/club116685742?w=wall-116685742_1259  https://vk.com/club116685742?w=wall-116685742_1258   ",
+    "output": [
+      "https://vk.ru/club116685742",
+      "https://vk.ru/club116685742"
+    ]
+  },
+  {
+    "id": 122,
+    "input": "https://vk.com/public217586772?w=wall-217586772_829 https://vk.com/public217586772?w=wall-217586772_827",
+    "output": [
+      "https://vk.ru/public217586772",
+      "https://vk.ru/public217586772"
+    ]
+  },
+  {
+    "id": 123,
+    "input": "lhttps://vk.com/wall-164880256_8655; https://t.me/centr_krsk/3381",
+    "output": [
+      "https://vk.ru/wall-164880256_8655",
+      "https://t.me/centr_krsk/3381"
+    ]
+  },
+  {
+    "id": 124,
+    "input": "https://vk.com/mboubogotolskayasosh?w=wall-3233172",
+    "output": [
+      "https://vk.ru/mboubogotolskayasosh"
+    ]
+  },
+  {
+    "id": 125,
+    "input": "https://vk.com/club216940268?w=wall-216940268_465  https://vk.com/club216940268?w=wall-216940268_464  https://vk.com/club216940268?w=wall-216940268_463 ",
+    "output": [
+      "https://vk.ru/club216940268",
+      "https://vk.ru/club216940268",
+      "https://vk.ru/club216940268"
+    ]
+  },
+  {
+    "id": 126,
+    "input": "https://vk.com/sayanskds?w=wall-217606065_104 https://vk.com/sayanskds?w=wall-217606065_103 ",
+    "output": [
+      "https://vk.ru/sayanskds",
+      "https://vk.ru/sayanskds"
+    ]
+  },
+  {
+    "id": 127,
+    "input": "https://vk.com/public217607085?w=wall-217607085_338 https://vk.com/public217607085?w=wall-217607085_337 https://vk.com/public217607085?w=wall-217607085_335 https://vk.com/public217607085?w=wall-217607085_334 https://vk.com/public217607085?w=wall-217607085_333",
+    "output": [
+      "https://vk.ru/public217607085",
+      "https://vk.ru/public217607085",
+      "https://vk.ru/public217607085",
+      "https://vk.ru/public217607085",
+      "https://vk.ru/public217607085"
+    ]
+  },
+  {
+    "id": 128,
+    "input": "https://vk.com/ddt.bogotol?w=wall-62785100_1739    https://vk.com/ddt.bogotol?w=wall-62785100_1741  https://vk.com/ddt.bogotol?w=wall-62785100_1744    https://vk.com/ddt.bogotol?w=wall-62785100_1747",
+    "output": [
+      "https://vk.ru/ddt.bogotol",
+      "https://vk.ru/ddt.bogotol",
+      "https://vk.ru/ddt.bogotol",
+      "https://vk.ru/ddt.bogotol"
+    ]
+  },
+  {
+    "id": 129,
+    "input": "https://checklink.mail.ru/proxy?es=cv5BBGntlm5NR45CvggIAWnDK1RbB2Mwn83scnMw1BA%3D&egid=upW6In%2Bl4MU4b1r00GMJRD6YR8joKK5Kbe3GBb640IQ%3D&url=https%3A%2F%2Fclick.mail.ru%2Fredir%3Fu%3Dhttps%253A%252F%252Fvk.com%252Fwall-192173969_450%26c%3Dswm%26r%3Dhttp%26o%3Dmail%26v%3D3%26s%3D3d18024315e7cad4&uidl=17104956420958166000&from=chernogorti%40mail.ru&to=chernogorti%40mail.ru&email=chernogorti%40mail.ru",
+    "output": [
+      "https://checklink.mail.ru/proxy"
+    ]
+  },
+  {
+    "id": 130,
+    "input": "https://m.vk.com/club195371896?from=groups",
+    "output": [
+      "https://vk.ru/club195371896"
+    ]
+  },
+  {
+    "id": 131,
+    "input": "https://vk.com/gorod_sport_minusinsk?w=wall-212854015_120%2Fall&ysclid=ltsjhxybh3385818409",
+    "output": [
+      "https://vk.ru/gorod_sport_minusinsk"
+    ]
+  },
+  {
+    "id": 132,
+    "input": "https://m.ok.ru/dk?st.cmd=altGroupMediaThemeComments&st.groupId=51551369887990&st.themeId=157256437397750&st.rf=off&_prevCmd=altGroupMain&tkn=7882&_cl.id=1710500566852&_clickLog=%5B%7B%22target%22%3A%22text%22%7D%2C%7B%22target%22%3A%22content%22%7D%2C%7B%22topicId%22%3A%22157256437397750%22%2C%22groupId%22%3A%2251551369887990%22%2C%22target%22%3A%22topicCard%22%7D%2C%7B%22feedPage%22%3A%221%22%2C%22topicId%22%3A%22157256437397750%22%2C%22feedPosition%22%3A%222%22%2C%22feedFeatures%22%3A%220c01b400020202ffffff0000ffff00000000000000010100800000ffff07000201b403036dac%22%2C%22feedId%22%3A%22feedId_030200002ee2bd1700f6000066207328f9f6%22%2C%22groupId%22%3A%2251551369887990%22%7D%2C%7B%22feedLocation%22%3A%22group%22%2C%22feedFilterId%22%3A%22101%22%2C%22offerLocation%22%3A%22FEED%22%7D%5D&_cl.sID=altGroupMain",
+    "output": [
+      "https://ok.ru/dk"
+    ]
+  },
+  {
+    "id": 133,
+    "input": "https://vk.com/dk_1_may?z=video-31195340_456239836%2Fc71e5a4234304642eb%2Fpl_wall_-31195340",
+    "output": [
+      "https://vk.ru/dk_1_may"
+    ]
+  },
+  {
+    "id": 134,
+    "input": "  https://vk.com/wall-130524322_4751",
+    "output": [
+      "https://vk.ru/wall-130524322_4751"
+    ]
+  },
+  {
+    "id": 135,
+    "input": "https://vk.com/musicdmsh11?w=wall-172123260_981      https://vk.com/musicdmsh11?z=photo-172123260_457241551%2Falbum-172123260_00%2Frev         https://vk.com/musicdmsh11?w=wall-172123260_984    https://vk.com/musicdmsh11?w=wall-172123260_986",
+    "output": [
+      "https://vk.ru/musicdmsh11",
+      "https://vk.ru/musicdmsh11",
+      "https://vk.ru/musicdmsh11",
+      "https://vk.ru/musicdmsh11"
+    ]
+  },
+  {
+    "id": 136,
+    "input": "https://vk.com/public212882977#:~:text=%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B8%D0%B5%20%D0%BC%D0%BE%D0%B8%20%D1%87%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D0%B8!",
+    "output": [
+      "https://vk.ru/public212882977"
+    ]
+  },
+  {
+    "id": 137,
+    "input": "https://vk.com/public212882977#:~:text=%D0%9C%D1%8B%20%D0%B3%D0%BE%D0%BB%D0%BE%D1%81%D1%83%D0%B5%D0%BC%20%D0%B7%D0%B0%20%D0%BC%D0%B8%D1%80%20%D0%BD%D0%B0%20%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5!",
+    "output": [
+      "https://vk.ru/public212882977"
+    ]
+  },
+  {
+    "id": 138,
+    "input": "https://vk.com/wall-217442289_977   https://vk.com/wall-217442289_980 https://vk.com/wall-217442289_981 ",
+    "output": [
+      "https://vk.ru/wall-217442289_977",
+      "https://vk.ru/wall-217442289_980",
+      "https://vk.ru/wall-217442289_981"
+    ]
+  },
+  {
+    "id": 139,
+    "input": "https://vk.com/club8564537?from=search&w=wall-8564537_1376",
+    "output": [
+      "https://vk.ru/club8564537"
+    ]
+  },
+  {
+    "id": 140,
+    "input": "https://vk.com/public212882977#:~:text=%D0%92%D0%BE%D1%82%20%D0%BD%D0%B0%D1%81%D1%82%D1%83%D0%BF%D0%B8%D0%BB%D0%B8%20%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%2C",
+    "output": [
+      "https://vk.ru/public212882977"
+    ]
+  },
+  {
+    "id": 141,
+    "input": "https://vk.com/public212882977#:~:text=%D0%95%D1%81%D0%BB%D0%B8%20%D0%B2%D0%B5%D1%80%D0%B8%D1%88%D1%8C%20%D1%82%D1%8B%20%D0%B2%20%D1%83%D0%B4%D0%B0%D1%87%D1%83",
+    "output": [
+      "https://vk.ru/public212882977"
+    ]
+  },
+  {
+    "id": 142,
+    "input": "https://vk.com/public212882977#:~:text=%D0%B2%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D0%B5%D0%BC%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%0A%23%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%B8%D0%B9%D0%BA%D1%80%D0%B0%D0%B9-,%D0%94%D0%B0%D0%B2%D0%B0%D0%B9%D1%82%D0%B5%20%D0%B6%D0%B5%20%D0%B4%D1%80%D1%83%D0%B6%D0%BD%D0%BE,-%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%20%D0%BF%D0%BE%D0%BC%D0%BE%D0%B6%D0%B5%D0%BC!",
+    "output": [
+      "https://vk.ru/public212882977"
+    ]
+  },
+  {
+    "id": 143,
+    "input": "https://m.vk.com/wall-217442843_151?from=feed_search/0/%23%D0%B2%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D0%B5%D0%BC%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0",
+    "output": [
+      "https://vk.ru/wall-217442843_151"
+    ]
+  },
+  {
+    "id": 144,
+    "input": "https://vk.com/brigantina_school_2?w=wall-160543380_3226%2Fall.https://vk.com/brigantina_school_2?w=wall-160543380_3230%2Fall.https://vk.com/brigantina_school_2?w=wall-160543380_3228%2Fall  ",
+    "output": [
+      "https://vk.ru/brigantina_school_2",
+      "https://vk.ru/brigantina_school_2",
+      "https://vk.ru/brigantina_school_2"
+    ]
+  },
+  {
+    "id": 145,
+    "input": "https://vk.com/public111896011?_smt=groups_list%3A1&w=wall-111896011_829&clckid=70406f6c",
+    "output": [
+      "https://vk.ru/public111896011"
+    ]
+  },
+  {
+    "id": 146,
+    "input": " https://vk.com/wall-217205650_305",
+    "output": [
+      "https://vk.ru/wall-217205650_305"
+    ]
+  },
+  {
+    "id": 147,
+    "input": "https://vk.com/public212882977#:~:text=%D0%9E%D1%87%D0%B5%D0%BD%D1%8C%20%D1%80%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D0%BD%D0%BE%2C%20%D1%87%D1%82%D0%BE%20%D0%B8%20%D0%BC%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D1%8C%20%D0%BD%D0%B5%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B2%20%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B5",
+    "output": [
+      "https://vk.ru/public212882977"
+    ]
+  },
+  {
+    "id": 148,
+    "input": "https://vk.com/ds2_rodnichok?z=photo-217035400_457240011%2Falbum-217035400_00%2Frev    https://vk.com/ds2_rodnichok?z=photo-217035400_457240012%2Falbum-217035400_00%2Frev    https://vk.com/ds2_rodnichok?z=photo-217035400_457240013%2Falbum-217035400_00%2Frev    https://vk.com/ds2_rodnichok?z=photo-217035400_457240014%2Falbum-217035400_00%2Frev  ",
+    "output": [
+      "https://vk.ru/ds2_rodnichok",
+      "https://vk.ru/ds2_rodnichok",
+      "https://vk.ru/ds2_rodnichok",
+      "https://vk.ru/ds2_rodnichok"
+    ]
+  },
+  {
+    "id": 149,
+    "input": "https://m.ok.ru/dk?st.cmd=altGroupMediaThemeComments&st.groupId=61519743942742&st.themeId=157162469760342&st.rf=off&_prevCmd=altGroupMain&tkn=5375&_cl.id=1710566929716&_clickLog=%5B%7B%22target%22%3A%22text%22%7D%2C%7B%22target%22%3A%22content%22%7D%2C%7B%22topicId%22%3A%22157162469760342%22%2C%22groupId%22%3A%2261519743942742%22%2C%22target%22%3A%22topicCard%22%7D%2C%7B%22feedPage%22%3A%221%22%2C%22topicId%22%3A%22157162469760342%22%2C%22feedPosition%22%3A%224%22%2C%22feedFeatures%22%3A%220c01b400020202ffffff0000ffff00000000000000010100800000ffff07000401b401d0f7a4%22%2C%22feedId%22%3A%22feedId_0302000037f3ae7c00560000ad55479d9756%22%2C%22groupId%22%3A%2261519743942742%22%7D%2C%7B%22feedLocation%22%3A%22group%22%2C%22feedFilterId%22%3A%22101%22%2C%22offerLocation%22%3A%22FEED%22%7D%5D&_cl.sID=altGroupMain&_cl.id=1710566954674&_clickLog=%5B%7B%22target%22%3A%22text%22%7D%2C%7B%22target%22%3A%22content%22%7D%2C%7B%22topicId%22%3A%22157162469760342%22%2C%22groupId%22%3A%2261519743942742%22%2C%22target%22%3A%22topicCard%22%7D%2C%7B%22feedPage%22%3A%221%22%2C%22topicId%22%3A%22157162469760342%22%2C%22feedPosition%22%3A%224%22%2C%22feedFeatures%22%3A%220c01b400020202ffffff0000ffff00000000000000010100800000ffff07000401b401d0f7a4%22%2C%22feedId%22%3A%22feedId_0302000037f3ae7c00560000ad55479d9756%22%2C%22groupId%22%3A%2261519743942742%22%7D%2C%7B%22feedLocation%22%3A%22group%22%2C%22feedFilterId%22%3A%22101%22%2C%22offerLocation%22%3A%22FEED%22%7D%5D&_cl.sID=altGroupMain&_cl.id=1710566990806&_clickLog=%5B%7B%22target%22%3A%22text%22%7D%2C%7B%22target%22%3A%22content%22%7D%2C%7B%22topicId%22%3A%22157162469760342%22%2C%22groupId%22%3A%2261519743942742%22%2C%22target%22%3A%22topicCard%22%7D%2C%7B%22feedPage%22%3A%221%22%2C%22topicId%22%3A%22157162469760342%22%2C%22feedPosition%22%3A%224%22%2C%22feedFeatures%22%3A%220c01b400020202ffffff0000ffff00000000000000010100800000ffff07000401b401d0f7a4%22%2C%22feedId%22%3A%22feedId_0302000037f3ae7c00560000ad55479d9756%22%2C%22groupId%22%3A%2261519743942742%22%7D%2C%7B%22feedLocation%22%3A%22group%22%2C%22feedFilterId%22%3A%22101%22%2C%22offerLocation%22%3A%22FEED%22%7D%5D&_cl.sID=altGroupMain",
+    "output": [
+      "https://ok.ru/dk"
+    ]
+  },
+  {
+    "id": 150,
+    "input": "https://vk.com/adscreate?post_id=-217099447_350&last=1&utm_source=vk_post_header_promote",
+    "output": [
+      "https://vk.ru/adscreate"
+    ]
+  },
+  {
+    "id": 151,
+    "input": "https://vk.com/public201357855?w=wall-201357855_713  https://vk.com/public201357855?w=wall-201357855_715 https://vk.com/public201357855?w=wall-201357855_714  https://vk.com/public201357855?w=wall-201357855_716",
+    "output": [
+      "https://vk.ru/public201357855",
+      "https://vk.ru/public201357855",
+      "https://vk.ru/public201357855",
+      "https://vk.ru/public201357855"
+    ]
+  },
+  {
+    "id": 152,
+    "input": "https://vk.com/club193916663?w=wall-193916663_896%2Fall&ysclid=lttp3hvw2773687649#:~:text=%D0%9B%D1%8E%D0%B4%D0%B8%20%D1%81%D1%82%D0%B0%D1%80%D1%88%D0%B5%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%82%20%D0%B2%20%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B0%D1%85%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B8%D0%BC%20%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%8E%D1%82%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%20%D0%BC%D0%BE%D0%BB%D0%BE%D0%B4%D1%8B%D0%BC.%20%D0%9F%D0%B5%D0%BD%D1%81%D0%B8%D0%BE%D0%BD%D0%B5%D1%80%D0%BA%D0%B0%20%D0%9A%D1%83%D0%BB%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%97%D0%BE%D1%8F%20%D0%98%D0%BB%D1%8C%D0%B8%D0%BD%D0%B8%D1%87%D0%BD%D0%B0%2C%20%D0%B1%D1%8B%D0%B2%D1%88%D0%B8%D0%B9%20%D0%B2%D0%BE%D1%81%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%81%D0%B0%D0%B4%D0%B0%2C%20%D0%B2%D1%81%D0%B5%D0%B3%D0%B4%D0%B0%20%D0%BF%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%BD%D0%B0%20%D1%81%D0%B2%D0%BE%D0%B9%20%D0%B8%D0%B7%D0%B1%D0%B8%D1%80%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BE%D0%BA%2C%20%D1%81%D1%87%D0%B8%D1%82%D0%B0%D0%B5%D1%82%20%D1%8D%D1%82%D0%BE%20%D0%B4%D0%B5%D0%BB%D0%BE%D0%BC%20%D1%87%D0%B5%D1%81%D1%82%D0%B8.",
+    "output": [
+      "https://vk.ru/club193916663"
+    ]
+  },
+  {
+    "id": 153,
+    "input": "https://vk.com/im?sel=163422730&w=story68014149_456239020",
+    "output": [
+      "https://vk.ru/im"
+    ]
+  },
+  {
+    "id": 154,
+    "input": "vk.com/clip-39051755_456239257?c=1",
+    "output": [
+      "https://vk.ru/clip-39051755_456239257"
+    ]
+  },
+  {
+    "id": 155,
+    "input": "https://vk.com/public217017790?w=wall-217017790_1204                    https://vk.com/public217017790?w=wall-217017790_1203                   https://vk.com/public217017790?w=wall-217017790_1204    ",
+    "output": [
+      "https://vk.ru/public217017790",
+      "https://vk.ru/public217017790",
+      "https://vk.ru/public217017790"
+    ]
+  },
+  {
+    "id": 156,
+    "input": " https://vk.com/wall-217605191_4412 ",
+    "output": [
+      "https://vk.ru/wall-217605191_4412"
+    ]
+  },
+  {
+    "id": 157,
+    "input": "https://vk.com/wall-217442289_984  https://vk.com/wall-217442289_986 https://vk.com/wall-217442289_987   https://vk.com/wall-217442289_988  https://vk.com/wall-217442289_989 ",
+    "output": [
+      "https://vk.ru/wall-217442289_984",
+      "https://vk.ru/wall-217442289_986",
+      "https://vk.ru/wall-217442289_987",
+      "https://vk.ru/wall-217442289_988",
+      "https://vk.ru/wall-217442289_989"
+    ]
+  },
+  {
+    "id": 158,
+    "input": "https://m.vk.com/public194883008?from=group",
+    "output": [
+      "https://vk.ru/public194883008"
+    ]
+  },
+  {
+    "id": 159,
+    "input": "https://vk.com/ozer.detsad6?w=wall-20222433 https://vk.com/ozer.detsad6?w=wall-202224332_727%2Fall  2_720%2Fall      ",
+    "output": [
+      "https://vk.ru/ozer.detsad6",
+      "https://vk.ru/ozer.detsad6"
+    ]
+  },
+  {
+    "id": 160,
+    "input": "https://vk.com/feed?q=%23ДетскийсадКолокольчикНовобирилюссы&section=search&w=wall640979532_403",
+    "output": [
+      "https://vk.ru/feed"
+    ]
+  },
+  {
+    "id": 161,
+    "input": "https://vk.com/public212882977#:~:text=%D0%9C%D0%BE%D1%8F%20%D1%81%D0%B5%D0%BC%D1%8C%D1%8F%20%D0%BA%D1%80%D0%B5%D0%BF%D0%BA%D0%B0%2C%20%D0%B4%D1%80%D1%83%D0%B6%D0%BD%D0%B0",
+    "output": [
+      "https://vk.ru/public212882977"
+    ]
+  },
+  {
+    "id": 162,
+    "input": "https://vk.com/karatuzrb?ysclid=ltuwj24q6u748325577&z=photo-217460297_457239153%2Falbum-217460297_00%2Frev",
+    "output": [
+      "https://vk.ru/karatuzrb"
+    ]
+  },
+  {
+    "id": 163,
+    "input": "https://vk.com/ds2_rodnichok?z=photo-217035400_457240015%2Falbum-217035400_00%2Frev    https://vk.com/ds2_rodnichok?z=photo-217035400_457240016%2Falbum-217035400_00%2Frev  https://vk.com/ds2_rodnichok?z=photo-217035400_457240017%2Falbum-217035400_00%2Frev  https://vk.com/ds2_rodnichok?z=photo-217035400_457240018%2Falbum-217035400_00%2Frev  ",
+    "output": [
+      "https://vk.ru/ds2_rodnichok",
+      "https://vk.ru/ds2_rodnichok",
+      "https://vk.ru/ds2_rodnichok",
+      "https://vk.ru/ds2_rodnichok"
+    ]
+  },
+  {
+    "id": 164,
+    "input": "t.me/nazarovoofficially /8243",
+    "output": [
+      "https://t.me/nazarovoofficially"
+    ]
+  },
+  {
+    "id": 165,
+    "input": "https://ok.ru/profile/597508972312/statuses/157333235310616 https://vk.com/club216937690?w=wall-216937690_255%2Fall   https://vk.com/club216937690?w=wall-216937690_257%2Fall https://ok.ru/profile/597508972312/statuses/157334639157272 ",
+    "output": [
+      "https://ok.ru/profile/597508972312/statuses/157333235310616",
+      "https://vk.ru/club216937690",
+      "https://vk.ru/club216937690",
+      "https://ok.ru/profile/597508972312/statuses/157334639157272"
+    ]
+  },
+  {
+    "id": 166,
+    "input": "https://vk.com/musicdmsh11?w=wall-172123260_1002    https://vk.com/musicdmsh11?w=wall-172123260_1001    https://vk.com/musicdmsh11?w=wall-172123260_997 ",
+    "output": [
+      "https://vk.ru/musicdmsh11",
+      "https://vk.ru/musicdmsh11",
+      "https://vk.ru/musicdmsh11"
+    ]
+  },
+  {
+    "id": 167,
+    "input": "• https://vk.com/wall-217094378_301",
+    "output": [
+      "https://vk.ru/wall-217094378_301"
+    ]
+  },
+  {
+    "id": 168,
+    "input": "https://vk.com/public217385721?w=wall-217385721_469,https://vk.com/public217385721?w=wall-217385721_470, https://vk.com/public217385721?w=wall-217385721_473 , https://vk.com/public217385721?w=wall-217385721_467",
+    "output": [
+      "https://vk.ru/public217385721",
+      "https://vk.ru/public217385721",
+      "https://vk.ru/public217385721",
+      "https://vk.ru/public217385721"
+    ]
+  },
+  {
+    "id": 169,
+    "input": "http://vk.com/yarsklib?w=wall-36619187_17681",
+    "output": [
+      "https://vk.ru/yarsklib"
+    ]
+  },
+  {
+    "id": 170,
+    "input": "https://vk.com/id17504792?from=search&w=wall17504792_1758%2Fall, https://vk.com/id17504792?from=search&w=wall17504792_1761%2Fall, https://vk.com/id17504792?from=search&w=wall17504792_1762%2Fall, https://vk.com/id17504792?from=search&w=wall17504792_1767%2Fall, https://vk.com/id17504792?from=search&w=wall17504792_1770%2Fall, https://vk.com/id17504792?from=search&w=wall17504792_1771%2Fall, https://vk.com/id17504792?from=search&w=wall17504792_1772%2Fall, https://vk.com/club190022160?from=search&w=wall-190022160_1523%2Fall",
+    "output": [
+      "https://vk.ru/id17504792",
+      "https://vk.ru/id17504792",
+      "https://vk.ru/id17504792",
+      "https://vk.ru/id17504792",
+      "https://vk.ru/id17504792",
+      "https://vk.ru/id17504792",
+      "https://vk.ru/id17504792",
+      "https://vk.ru/club190022160"
+    ]
+  },
+  {
+    "id": 171,
+    "input": "https://vk.com/maloeoz3?from=search&w=wall-128538173_3142%2Fall, https://vk.com/maloeoz3?from=search&w=wall-128538173_3145%2Fall, https://vk.com/maloeoz3?from=search&w=wall-128538173_3146%2Fall, https://vk.com/maloeoz3?from=search&w=wall-128538173_3149%2Fall, https://vk.com/maloeoz3?from=search&w=wall-128538173_3154%2Fall",
+    "output": [
+      "https://vk.ru/maloeoz3",
+      "https://vk.ru/maloeoz3",
+      "https://vk.ru/maloeoz3",
+      "https://vk.ru/maloeoz3",
+      "https://vk.ru/maloeoz3"
+    ]
+  },
+  {
+    "id": 172,
+    "input": "https://vk.com/club188939124?from=search&w=wall-188939124_797%2Fall, https://vk.com/club188939124?from=search&w=wall-188939124_799%2Fall, https://vk.com/club188939124?from=search&w=wall-188939124_802%2Fall, https://vk.com/club188939124?from=search&w=wall-188939124_803%2Fall,  https://vk.com/club188939124?from=search&w=wall-188939124_805%2Fall",
+    "output": [
+      "https://vk.ru/club188939124",
+      "https://vk.ru/club188939124",
+      "https://vk.ru/club188939124",
+      "https://vk.ru/club188939124",
+      "https://vk.ru/club188939124"
+    ]
+  }
+]
