@@ -207,6 +207,27 @@ def create_task():
     next_id += 1
     tasks.append(task)
     return jsonify(task), 201
+@app.post("/tasks")
+def create_task():
+    """POST /tasks — создать задачу."""
+    global next_id
+    data = request.get_json(silent=True)
+    if not isinstance(data, dict):
+        return err("тело запроса должно быть JSON-объектом", 400)
+
+    title, error = validate_title(data)
+    if error is not None:
+        return error
+
+    task = {
+        "id": next_id,
+        "title": title,
+        "done": bool(data.get("done", False)),
+        "created_at": now_iso(),
+    }
+    next_id += 1
+    tasks.append(task)
+    return jsonify(task), 201
 
 @app.put("/tasks/<int:task_id>")
 def replace_task(task_id):
@@ -260,11 +281,3 @@ def delete_task(task_id):
 
 if __name__ == "__main__":
     app.run(debug=True)
-
-
-
-
-
-
-
-
